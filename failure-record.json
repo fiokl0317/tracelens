@@ -1,0 +1,42 @@
+{
+  "classification": "实际运行失败，非模型语义 Bad Case",
+  "source": "持久评测记录 + 2026-11-15 诊断工具输出摘要",
+  "original": {
+    "sampleId": "normal",
+    "split": "regression",
+    "source": "项目编写的虚构评测材料，非真实访谈",
+    "model": "gpt-5.4-mini",
+    "promptVersion": "interview-problems-v2.0.0",
+    "at": "2026-11-15T03:52:13.742Z",
+    "httpStatus": 429,
+    "latencyMs": 3341,
+    "result": {
+      "error": {
+        "code": "RATE_LIMIT",
+        "message": "模型服务限流，请稍后重试或手动整理。"
+      },
+      "runId": "df9cc2e1-5491-4f59-ac31-4d6fca9a6eb9"
+    },
+    "humanReview": {
+      "status": "未评审",
+      "support": null,
+      "criticalOmissions": null,
+      "notes": ""
+    }
+  },
+  "diagnostic": {
+    "httpStatus": 429,
+    "code": "credit_balance_exhausted",
+    "type": "insufficient_quota",
+    "input": "仅回复 OK",
+    "note": "最小诊断的工具输出在对话中保留，未保存独立 runId；不伪造编号。"
+  },
+  "inputExcerpt": "周五有事想退出，但报名页找不到取消入口，我只好发消息请负责人帮我退。",
+  "expected": "normal 合成样本中的取消障碍；无模型输出，无法判断语义质量。",
+  "fix": {
+    "commit": "5e86b1d803ac370cfc966baa0ee03cb5b5ea378d",
+    "change": "识别 credit_balance_exhausted 和 insufficient_quota 类型，返回 QUOTA",
+    "verification": "模拟同类错误回归通过；未完成同样本真实成功复测"
+  },
+  "limitation": "3341ms 是失败请求耗时，不是生成速度。没有 token 用量或质量分数。"
+}

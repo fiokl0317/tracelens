@@ -1,0 +1,81 @@
+{
+  "asOf": "2026-11-26",
+  "scope": "GitHub Pages export; curated evidence, not a third-party audit",
+  "files": [
+    {
+      "path": "./comparison.md",
+      "sha256": "aaeb640eeb120ed05fd7e416cb5bf283441dc74bf042dc42f0cc3da97fa89aca",
+      "bytes": 5508
+    },
+    {
+      "path": "./eval-cases.json",
+      "sha256": "e2a582700d081f133b19aaae4955bbddf22cbd074f98c1352723f15aa153cbde",
+      "bytes": 4266
+    },
+    {
+      "path": "./evaluation-plan.md",
+      "sha256": "a61a2eac97b9ca9b45c7e780dc1ce0526b9c661eb8528a2eaa7e0879aa3a2fca",
+      "bytes": 2835
+    },
+    {
+      "path": "./evaluation-template.json",
+      "sha256": "2497558da32b2dd7b0af72303d564679e934e3967e663edb40f0a3ebb093738d",
+      "bytes": 705
+    },
+    {
+      "path": "./evidence-index.md",
+      "sha256": "3817d0b0622022ddac9f89cd837dd7f957e676669221c9b85baf2c928c4972a8",
+      "bytes": 4542
+    },
+    {
+      "path": "./failure-record.json",
+      "sha256": "c4eff8d9945c108ecb95398e89effe833497c797d62a1e9d20fb01c8184b5294",
+      "bytes": 1638
+    },
+    {
+      "path": "./gaps.md",
+      "sha256": "f2431f8f35f9dae1067e1906aaaf329551918febf61f8f24182d781c604e4202",
+      "bytes": 1142
+    },
+    {
+      "path": "./interaction-record.md",
+      "sha256": "df8d076f23f848168d3dbb3ead0147de73f1be3d8ea132e148125464bc15c7bd",
+      "bytes": 3287
+    },
+    {
+      "path": "./interview-script.md",
+      "sha256": "4139876d8bb321a3f260fd378a44951e80d4f1e0c909f07c913ed11b7347d53a",
+      "bytes": 3230
+    },
+    {
+      "path": "./process-record.md",
+      "sha256": "81065f584058e89bd5274d67f782fc66e13e5f14e4782207417b1b1f0d823b0d",
+      "bytes": 2790
+    },
+    {
+      "path": "./research-templates.md",
+      "sha256": "9ac9e469331f72881d0330ebad5964eda7af42d614abbc2a29205d059d13eb2e",
+      "bytes": 2586
+    },
+    {
+      "path": "./test-run-2026-11-16.txt",
+      "sha256": "99f93e7cd0264b2281958abacd9bedd0b3f0d9ab057688b04fe7432d46f83e0f",
+      "bytes": 4224
+    },
+    {
+      "path": "./edit.jpg",
+      "sha256": "30f60f45bf7a0770051382b88eda2cbf233d88496b6a561330d4a131d77a5a08",
+      "bytes": 60973
+    },
+    {
+      "path": "./result.jpg",
+      "sha256": "0c2b8afb7a2861bee7d3983e30e3a0fbd78a87d0c548543eee7a30e493f2020a",
+      "bytes": 47127
+    },
+    {
+      "path": "./review.jpg",
+      "sha256": "c103d1c5a78f44240f3532bab25bd9740a832136c2e2cad57b18b49575adb5ea",
+      "bytes": 73656
+    }
+  ]
+}
